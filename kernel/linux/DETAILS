@@ -1,5 +1,5 @@
           MODULE=linux
-         VERSION=7.2.15
+         VERSION=7.3.3
             BASE=$(echo $VERSION | cut -d. -f1,2)
           SOURCE=$MODULE-$BASE.tar.xz
 if [ -n "$(echo $VERSION | cut -d. -f3)" ] ; then
@@ -9,11 +9,11 @@ fi
    SOURCE_URL[1]=https://www.kernel.org/pub/linux/kernel/v7.x/
   SOURCE2_URL[0]=$KERNEL_URL/pub/linux/kernel/v7.x/
   SOURCE2_URL[1]=https://www.kernel.org/pub/linux/kernel/v7.x/
-      SOURCE_VFY=sha256:f9fef3d14c0df53819026f4be74459835c2a0b0dcbf5b5bbd9ea19f0829402b3
-     SOURCE2_VFY=sha256:2d89124e7adfe0e806bd4ae2c67da530ec4e7b45f466ccae77464dbcc878c7ac
+      SOURCE_VFY=sha256:87363c24f10e06321eb362765521094e94471f6bff8bce2d6b3e40f39f004953
+     SOURCE2_VFY=sha256:4ebf04f150a2cfd11a435b3fbb1be1f2026dab1b42dc5921e4d86e8c4b23a72d
         WEB_SITE=https://www.kernel.org/
          ENTERED=20111121
-         UPDATED=20261108
+         UPDATED=20261106
            SHORT="The core of a Linux GNU Operating System"
 TMPFS=off
 KEEP_SOURCE=on
