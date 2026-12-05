@@ -1,7 +1,7 @@
 # using -pipe causes spurious test-suite failures
 bad_flags -pipe &&
 
-export DESTDIR=$(pwd)/INSTALL_$VERSION &&
+export DESTDIR=$(pwd)/destdir_gcc-$VERSION &&
 mkdir $DESTDIR &&
 
 mkdir BUILD &&
@@ -76,4 +76,4 @@ install -m0755 {${SCRIPT_DIRECTORY},$DESTDIR/usr/bin}/c99 &&
 rm -f $DESTDIR/usr/lib/gcc/$BUILD/$VERSION/include-fixed/freetype
 
 prepare_install &&
-cp -rfv --remove-destination $DESTDIR/* /
+cp -arfv --remove-destination $DESTDIR/* /
