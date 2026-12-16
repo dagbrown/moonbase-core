@@ -7,6 +7,7 @@ mkdir -p ${DESTDIR}/{bin,boot,dev,etc,lib,media,mnt,opt,sbin,srv,tmp,usr,var} &&
 
 # / Specific Options
 mkdir -p ${DESTDIR}/{home,root} &&
+chmod 0700 ${DESTDIR}/root &&
 
 # /etc Requirements
 mkdir -p ${DESTDIR}/etc/opt &&
@@ -34,6 +35,7 @@ mkdir -p ${DESTDIR}/usr/share/games &&
 
 # /var Requirements
 mkdir -p ${DESTDIR}/var/{cache,lib,local,log,opt,spool,tmp} &&
+chmod 1777 ${DESTDIR}/tmp ${DESTDIR}/var/tmp &&
 # /var Systemd addition
 ln -sfT ../run ${DESTDIR}/var/run &&
 ln -sfT ../run/lock ${DESTDIR}/var/lock &&

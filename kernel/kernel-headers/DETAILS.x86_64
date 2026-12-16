@@ -1,12 +1,12 @@
             MODULE=kernel-headers
-           VERSION=7.2.1
+           VERSION=7.3.8
             SOURCE=kernel-headers-$VERSION-x86_64.tar.bz2
   SOURCE_DIRECTORY=${BUILD_DIRECTORY}/kernel-headers-$VERSION-x86_64
         SOURCE_URL=$MIRROR_URL
-        SOURCE_VFY=sha256:0cbd61d935830174ae46c5c0fd84aee8894ee6f425ad4b322b188911bba36b54
-          WEB_SITE=http://www.lunar-linux.org/
+        SOURCE_VFY=sha256:9d93d0ac107a151213402d0de985bf175625448a882094fa6931cf9cbdbab417
+          WEB_SITE=https://lunar-linux.org/
            ENTERED=20040226
-           UPDATED=20260828
+           UPDATED=20261215
              SHORT="Sanitized kernel headers for userspace"
 
 cat << EOF
