@@ -33,13 +33,14 @@ OPTS+=" --build=$BUILD                \
         --disable-werror              \
         --disable-libssp              \
         --disable-multilib            \
+        --disable-bootstrap           \
         --disable-libstdcxx-pch       \
         --disable-libunwind-exceptions \
         --disable-fixincludes"
 
 ../configure $OPTS &&
 
-make CFLAGS='-O' LIBCFLAGS='-g -O2' LIBCXXFLAGS='-g -O2 -fno-implicit-templates' bootstrap-lean &&
+make CFLAGS='-O' LIBCFLAGS='-g -O2' LIBCXXFLAGS='-g -O2 -fno-implicit-templates' &&
 make install DESTDIR=$DESTDIR &&
 if [ -d $DESTDIR/usr/lib64 ]
 then
